@@ -78,7 +78,48 @@
 
       <section id="results-section">
         <h2>Monitored APIs Status</h2>
-        <p>Here we will build the latency results table on Day 5.</p>
+
+        <table>
+          <caption>Monitored APIs Latency &amp; HTTP Status</caption>
+          <thead>
+            <tr>
+              <th scope="col">API Name</th>
+              <th scope="col">Endpoint</th>
+              <th scope="col">HTTP Status</th>
+              <th scope="col">Latency (ms)</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="results-body">
+            <tr>
+              <td>GitHub Public API</td>
+              <td>https://api.github.com</td>
+              <td>200 OK</td>
+              <td>124 ms</td>
+              <td>
+                <button type="button">Retry</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Missing Endpoint Test</td>
+              <td>https://httpstat.us/404</td>
+              <td>404 Not Found</td>
+              <td>210 ms</td>
+              <td>
+                <button type="button">Retry</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Slow Gateway Test</td>
+              <td>https://httpstat.us/504</td>
+              <td>504 Gateway Timeout</td>
+              <td>5000 ms</td>
+              <td>
+                <button type="button">Retry</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </section>
     </main>
 
