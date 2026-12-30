@@ -11,6 +11,8 @@
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header>
       <h1>PulseCheck</h1>
       <p>Real-time API latency &amp; HTTP status monitor</p>
@@ -23,7 +25,7 @@
       </ul>
     </nav>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <section id="monitor-section">
         <h2>Check a New API Endpoint</h2>
 
@@ -97,7 +99,12 @@
               <td>200 OK</td>
               <td>124 ms</td>
               <td>
-                <button type="button">Retry</button>
+                <button
+                  type="button"
+                  aria-label="Retry check for GitHub Public API"
+                >
+                  Retry
+                </button>
               </td>
             </tr>
             <tr>
@@ -106,7 +113,12 @@
               <td>404 Not Found</td>
               <td>210 ms</td>
               <td>
-                <button type="button">Retry</button>
+                <button
+                  type="button"
+                  aria-label="Retry check for Missing Endpoint Test"
+                >
+                  Retry
+                </button>
               </td>
             </tr>
             <tr>
@@ -115,7 +127,12 @@
               <td>504 Gateway Timeout</td>
               <td>5000 ms</td>
               <td>
-                <button type="button">Retry</button>
+                <button
+                  type="button"
+                  aria-label="Retry check for Slow Gateway Test"
+                >
+                  Retry
+                </button>
               </td>
             </tr>
           </tbody>
